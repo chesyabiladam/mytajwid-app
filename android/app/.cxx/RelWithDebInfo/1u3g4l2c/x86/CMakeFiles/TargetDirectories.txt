@@ -1,0 +1,2 @@
+C:/Users/chesy/StudioProjects/MyTajwid/android/app/.cxx/RelWithDebInfo/1u3g4l2c/x86/CMakeFiles/edit_cache.dir
+C:/Users/chesy/StudioProjects/MyTajwid/android/app/.cxx/RelWithDebInfo/1u3g4l2c/x86/CMakeFiles/rebuild_cache.dir

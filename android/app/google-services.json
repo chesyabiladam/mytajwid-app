@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "202061722854",
+    "project_id": "mytajwid-dc0f3",
+    "storage_bucket": "mytajwid-dc0f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202061722854:android:f5b725037c335c695df727",
+        "android_client_info": {
+          "package_name": "com.example.mytajwid"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "202061722854-1envsc8plte9jm8kpo8dnu1n1no9cb86.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-uKpIgZoENwLeK9pIaB7rtMhZDCDScbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "202061722854-1envsc8plte9jm8kpo8dnu1n1no9cb86.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

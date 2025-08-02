@@ -1,0 +1,2 @@
+C:/Users/chesy/StudioProjects/MyTajwid/android/app/.cxx/Debug/6r6v3o70/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/chesy/StudioProjects/MyTajwid/android/app/.cxx/Debug/6r6v3o70/armeabi-v7a/CMakeFiles/rebuild_cache.dir

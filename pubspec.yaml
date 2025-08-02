@@ -1,0 +1,126 @@
+name: mytajwid
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.9.0
+  firebase_auth: ^5.3.4
+  cloud_firestore: ^5.0.0
+  google_sign_in: ^6.2.2
+  firebase_storage: ^12.4.5
+
+
+  # Kekalkan versi just_audio sedia ada
+  just_audio: ^0.9.10
+
+  # Tambah untuk rakaman suara (optional)
+  flutter_sound: ^9.2.13+1
+  permission_handler: ^11.3.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_native_splash: ^2.3.9
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/mytajwid.png
+    - assets/bgmytajwid.png
+    - assets/sounds/correct_sound.mp3
+    - assets/sounds/incorrect_sound.mp3
+    - assets/makhraj_horizontal.png
+    - assets/makhraj_aljauf.jpg
+    - assets/makhraj_alhalqu.jpg
+    - assets/makhraj_allisan.jpg
+    - assets/makhraj_assyafatain.jpg
+    - assets/makhraj_alkhaisyum.jpg
+    - assets/sounds/min_sharri.wav
+    - assets/izhar_illustration.jpg
+    - assets/izhar_letters.gif
+    - assets/ikhfa_letters.gif
+    - assets/iqlab_letters.gif
+    - assets/idgham_letters.gif
+    - assets/sounds/iqlab_ba.mp3
+    - assets/sounds/idgham_ya.mp3
+    - assets/sounds/idgham_wau.mp3
+    - assets/sounds/idgham_mim.mp3
+    - assets/sounds/idgham_nun.mp3
+    - assets/sounds/idgham_Lam.mp3
+    - assets/sounds/idgham_raa.mp3
+    - assets/sounds/Izhar_ha.mp3
+    - assets/sounds/Izhar_haa.mp3
+    - assets/sounds/Izhar_ngain.mp3
+    - assets/sounds/Izhar_ghain.mp3
+    - assets/sounds/Izhar_kha.mp3
+    - assets/sounds/ikhfa_ta.mp3
+    - assets/sounds/ikhfa_dal.mp3
+    - assets/sounds/ikhfa_dha.mp3
+    - assets/sounds/ikhfa_dod.mp3
+    - assets/sounds/ikhfa_dzal.mp3
+    - assets/sounds/ikhfa_fa.mp3
+    - assets/sounds/ikhfa_jim.mp3
+    - assets/sounds/ikhfa_kaf.mp3
+    - assets/sounds/ikhfa_qaf.mp3
+    - assets/sounds/ikhfa_sa.mp3
+    - assets/sounds/ikhfa_sin.mp3
+    - assets/sounds/ikhfa_sod.mp3
+    - assets/sounds/ikhfa_syin.mp3
+    - assets/sounds/ikhfa_tha.mp3
+    - assets/sounds/ikhfa_zaa.mp3
+    - assets/sounds/iqlab_example.mp3
+    # example of izhar
+    - assets/sounds/contoh_haa.mp3
+    - assets/sounds/contoh_ngain.mp3
+    - assets/sounds/contoh_ha.mp3
+    - assets/sounds/contoh_ghain.mp3
+    - assets/sounds/contoh_kha.mp3
+    - assets/sounds/contoh_ain.mp3
+    # Ikhfa example audios
+    - assets/sounds/contoh_ta.mp3
+    - assets/sounds/contoh_sa.mp3
+    - assets/sounds/contoh_jim.mp3
+    - assets/sounds/contoh_dal.mp3
+    - assets/sounds/contoh_dzal.mp3
+    - assets/sounds/contoh_zaa.mp3
+    - assets/sounds/contoh_sin.mp3
+    - assets/sounds/contoh_syin.mp3
+    - assets/sounds/contoh_sod.mp3
+    - assets/sounds/contoh_dod.mp3
+    - assets/sounds/contoh_tha.mp3
+    - assets/sounds/contoh_dha.mp3
+    - assets/sounds/contoh_fa.mp3
+    - assets/sounds/contoh_qaf.mp3
+    - assets/sounds/contoh_kaf.mp3
+    - assets/sounds/contoh_idgham_ya.mp3
+    - assets/sounds/contoh_idgham_nun.mp3
+    - assets/sounds/contoh_idgham_mim.mp3
+    - assets/sounds/contoh_idgham_wau.mp3
+    - assets/sounds/contoh_idgham_lam.mp3
+    - assets/sounds/contoh_idgham_raa.mp3
+
+flutter_native_splash:
+  color: "#3C7962"
+  image: assets/mytajwid.png
+  android: true
+  ios: true
+  fullscreen: true
+  image_scale: 0.75
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/mytajwid.png"
